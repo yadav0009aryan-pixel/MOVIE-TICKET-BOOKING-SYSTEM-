@@ -409,7 +409,7 @@ def seed_database():
         print(f"Total Seats Created: {show_count * 50}")
         print(f"\nEvery movie now has shows in {len(city_theatres)} cities across 7 days!")
         print("Default accounts created:")
-        print("  - Admin: adarshguptaa1d2a3r4s5@gmail.com / adarsh123")
+        print("  - Admin: yadav0009aryan@gmail.com / aryan123")
         print("  - Standard User: user@booking.com / user123")
 
 if __name__ == "__main__":
